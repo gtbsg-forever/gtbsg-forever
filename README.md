@@ -16,18 +16,24 @@
         />
       </td>
       <td align="center" valign="middle" width="36%">
-        <img
-          src="https://skillicons.dev/icons?i=c,cpp,cmake,git,linux&theme=dark&perline=5"
-          alt="C, C++, CMake, Git and Linux"
-          width="190"
-          align="middle"
-        /><img
-          src="https://api.iconify.design/mdi/chip.svg?color=%23ffffff"
-          alt="Embedded systems"
-          width="36"
-          height="36"
-          align="middle"
-        />
+        <p align="center">
+          <img
+            src="https://skillicons.dev/icons?i=c,cpp,cmake&theme=dark"
+            alt="C, C++, and CMake"
+            height="64"
+          />
+          <br />
+          <img
+            src="https://skillicons.dev/icons?i=git,linux&theme=dark"
+            alt="Git and Linux"
+            height="64"
+          />&nbsp;&nbsp;<img
+            src="https://awsfundamentals.com/assets/aws-icons/Arch_FreeRTOS_64.svg"
+            alt="FreeRTOS real-time operating system"
+            width="64"
+            height="64"
+          />
+        </p>
       </td>
     </tr>
   </tbody>
