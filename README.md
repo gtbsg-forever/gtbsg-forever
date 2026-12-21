@@ -26,8 +26,8 @@
           alt="CMake and Git"
           align="middle"
         />&nbsp;<img
-          src="assets/asm.svg"
-          alt="Assembly language"
+          src="https://api.iconify.design/carbon/asm.svg?color=%23ffffff"
+          alt="Assembly language (ASM)"
           width="48"
           height="48"
           align="middle"
