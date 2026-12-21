@@ -3,7 +3,7 @@
     <tr>
       <td align="center" valign="middle" width="36%">
         <img
-          src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyotory&layout=compact&langs_count=6&card_width=300&theme=github_dark&hide_border=true&hide_title=true"
+          src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyotory&amp;layout=compact&amp;langs_count=6&amp;card_width=300&amp;theme=github_dark&amp;hide_border=true&amp;hide_title=true"
           alt="Most used programming languages with percentages"
           width="280"
         />
@@ -17,22 +17,13 @@
       </td>
       <td align="center" valign="middle" width="36%">
         <p align="center">
-          <img
-            src="https://skillicons.dev/icons?i=c,cpp,cmake&theme=dark"
-            alt="C, C++, and CMake"
-            height="64"
-          />
-          <br />
-          <img
-            src="https://skillicons.dev/icons?i=git,linux&theme=dark"
-            alt="Git and Linux"
-            height="64"
-          />&nbsp;&nbsp;<img
-            src="https://awsfundamentals.com/assets/aws-icons/Arch_FreeRTOS_64.svg"
-            alt="FreeRTOS real-time operating system"
-            width="64"
-            height="64"
-          />
+          <img src="https://skillicons.dev/icons?i=c&amp;theme=dark" alt="C" width="48" height="48" />&nbsp;&nbsp;
+          <img src="https://skillicons.dev/icons?i=cpp&amp;theme=dark" alt="C++" width="48" height="48" />&nbsp;&nbsp;
+          <img src="https://skillicons.dev/icons?i=cmake&amp;theme=dark" alt="CMake" width="48" height="48" />
+          <br /><br />
+          <img src="https://skillicons.dev/icons?i=git&amp;theme=dark" alt="Git" width="48" height="48" />&nbsp;&nbsp;
+          <img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" alt="Linux" width="48" height="48" />&nbsp;&nbsp;
+          <img src="https://placehold.co/64x64/000000/FFFFFF/png?text=RTOS" alt="RTOS" width="48" height="48" />
         </p>
       </td>
     </tr>
