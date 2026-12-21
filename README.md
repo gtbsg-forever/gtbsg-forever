@@ -17,19 +17,15 @@
       </td>
       <td align="center" valign="middle" width="36%">
         <img
-          src="https://skillicons.dev/icons?i=c,cpp,linux&theme=dark&perline=3"
-          alt="C, C++ and Linux"
-        />
-        <br />
-        <img
-          src="https://skillicons.dev/icons?i=cmake,git&theme=dark&perline=2"
-          alt="CMake and Git"
+          src="https://skillicons.dev/icons?i=c,cpp,cmake,git,linux&theme=dark&perline=5"
+          alt="C, C++, CMake, Git and Linux"
+          width="190"
           align="middle"
-        />&nbsp;<img
-          src="https://api.iconify.design/carbon/asm.svg?color=%23ffffff"
-          alt="Assembly language (ASM)"
-          width="48"
-          height="48"
+        /><img
+          src="https://api.iconify.design/mdi/chip.svg?color=%23ffffff"
+          alt="Embedded systems"
+          width="36"
+          height="36"
           align="middle"
         />
       </td>
