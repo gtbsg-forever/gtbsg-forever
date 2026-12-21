@@ -10,6 +10,6 @@
   </span>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <span>
-    <img src="https://skillicons.dev/icons?i=c,cpp,php,kotlin,cmake,git,linux&theme=dark&perline=3" alt="C, C++, PHP, Kotlin, CMake, Git and Linux" width="210" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,kotlin,cmake,git,linux&theme=dark&perline=3" alt="C, C++, PHP, Kotlin, CMake, Git and Linux" width="210" />
   </span>
 </p><!-- Customize the tools by editing the comma-separated icon names in the skillicons.dev URL. -->
