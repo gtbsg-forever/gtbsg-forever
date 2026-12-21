@@ -23,7 +23,7 @@
           <br /><br />
           <img src="https://skillicons.dev/icons?i=git&amp;theme=dark" alt="Git" width="48" height="48" />&nbsp;&nbsp;
           <img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" alt="Linux" width="48" height="48" />&nbsp;&nbsp;
-          <img src="https://placehold.co/64x64/000000/FFFFFF/png?text=RTOS" alt="RTOS" width="48" height="48" />
+          <img src="https://placehold.co/48x48/1e1e2e/FFFFFF/png?text=RTOS" alt="RTOS" width="48" height="48" />
         </p>
       </td>
     </tr>
