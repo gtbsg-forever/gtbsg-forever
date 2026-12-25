@@ -1,3 +1,4 @@
+<table align="center" width="100%">
 <tbody>
     <tr>
       <td align="center" valign="middle" width="36%">
