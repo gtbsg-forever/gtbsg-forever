@@ -1,9 +1,8 @@
-<!-- GitHub Profile README for @kyotory --><table align="center" width="100%">
-  <tbody>
+<tbody>
     <tr>
       <td align="center" valign="middle" width="36%">
         <img
-          src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyotory&amp;layout=compact&amp;langs_count=6&amp;card_width=300&amp;theme=github_dark&amp;hide_border=true&amp;hide_title=true"
+          src="https://github-readme-stats.vercel.app/api/top-langs/?username=gtbsg-forever&amp;layout=compact&amp;langs_count=6&amp;card_width=300&amp;theme=github_dark&amp;hide_border=true&amp;hide_title=true"
           alt="Most used programming languages with percentages"
           width="280"
         />
